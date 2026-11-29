@@ -559,6 +559,8 @@ code, .code-format {
     radial-gradient(70% 55% at 30% 18%, rgba(255, 244, 214, .85), rgba(255, 244, 214, 0) 62%),
     linear-gradient(158deg, #d8c48d 0%, #b79f68 34%, #8d9a6a 68%, #55613f 100%);
   box-shadow: var(--shadow-lg), inset 0 0 0 1px rgba(255, 255, 255, .12);
+  background-image: url(../assets/SalamiehOliveOilBottle.jpeg);
+  background-size: cover;
 }
 .art-grove.small { aspect-ratio: 16 / 10; }
 
@@ -719,6 +721,8 @@ code, .code-format {
     radial-gradient(65% 50% at 26% 14%, rgba(255, 248, 226, .9), rgba(255, 248, 226, 0) 62%),
     linear-gradient(148deg, #e2d7bb 0%, #c0ad86 38%, #8c8668 72%, #5c5c47 100%);
   box-shadow: var(--shadow-md);
+  background-image: url(../assets/SalamiehOliveOilBottle.jpeg);
+  background-size: cover;
 }
 
 /* --------------------------------------------------------------------------
@@ -1095,16 +1099,25 @@ tbody tr:hover td { background: rgba(201, 164, 92, .06); }
   background:
     radial-gradient(60% 55% at 32% 18%, rgba(236, 246, 205, .75), rgba(236, 246, 205, 0) 65%),
     linear-gradient(156deg, #c7d3a4 0%, #8fa273 42%, #47532f 100%);
+  background-image: url(../assets/SalamiehOliveOilBottle.jpeg);
+  background-size: cover;
+  
 }
 .art-classic {
   background:
     radial-gradient(60% 55% at 32% 18%, rgba(255, 246, 214, .8), rgba(255, 246, 214, 0) 65%),
     linear-gradient(156deg, #e7d9b3 0%, #bda06a 0%, #b7a06a 44%, #6b6a45 100%);
-}
+  background-image: url(../assets/SalamiehOliveOilBottle.jpeg);
+  background-size: contain;
+  /* background-repeat: no-repeat;
+  background-position: center; */
+  }
 .art-bulk {
   background:
     radial-gradient(60% 55% at 32% 18%, rgba(235, 231, 219, .8), rgba(235, 231, 219, 0) 65%),
     linear-gradient(156deg, #d9d3c3 0%, #969982 48%, #3b4031 100%);
+  background-image: url(../assets/SalamiehOliveOilBottle.jpeg);
+  background-size: contain;
 }
 
 .pill {
