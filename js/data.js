@@ -40,7 +40,7 @@
       icon:       "assets/logo/OZAIT-logo-icon.ico",
     },
 
-    heroImage: "assets/SalamiehOliveOilBottle.jpeg",
+    heroImage: "assets/OZAITOliveOilBottle.jpeg",
 
     lotCodePrefix: "OZ",
   };
