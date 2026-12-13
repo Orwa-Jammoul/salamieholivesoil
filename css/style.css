@@ -819,7 +819,7 @@ code, .code-format {
   line-height: 1.62;
   color: var(--muted);
 }
-.check-list li::before {
+/* .check-list li::before {
   content: "";
   position: absolute;
   left: 0;
@@ -830,8 +830,15 @@ code, .code-format {
   border-bottom: 2px solid var(--gold);
   transform: rotate(-45deg);
   border-radius: 1px;
+} */
+.check-list li strong { 
+  color: var(--ink); font-weight: 600; 
 }
-.check-list li strong { color: var(--ink); font-weight: 600; }
+
+.one-document li strong{
+  display: inline !important;
+
+}
 
 /* Info panel */
 .info-panel {
@@ -1688,4 +1695,402 @@ tbody tr:hover td { background: rgba(201, 164, 92, .06); }
   .section, .hero { padding-block: 1.5rem; }
   .reveal { opacity: 1 !important; transform: none !important; }
   a[href]::after { content: " (" attr(href) ")"; font-size: .75em; color: #555; }
+}
+
+
+/* =========================================================================
+   COA SECTION — #coa  (quality.html)
+   "One document. Ten truths about the oil."
+   Numbered card grid + designed download panel on dark background.
+   ========================================================================= */
+
+#coa {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Subtle gold glow behind the section for depth */
+#coa::before {
+  content: "";
+  position: absolute;
+  top: -25%;
+  right: -15%;
+  width: 720px;
+  height: 720px;
+  background: radial-gradient(circle, rgba(201, 164, 92, 0.10), transparent 62%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+#coa > .container {
+  position: relative;
+  z-index: 1;
+}
+
+/* Headline — the em becomes the gold accent, everything else stays quiet */
+#coa .section-head h2 {
+  font-style: normal;
+  letter-spacing: -0.02em;
+}
+
+#coa .section-head h2 em {
+  font-style: italic;
+  color: #c9a45c;
+  font-family: "Fraunces", Georgia, serif;
+}
+
+#coa .section-head .lead {
+  max-width: 640px;
+}
+
+/* -------------------------------------------------------------------------
+   THE TEN TRUTHS — numbered grid
+   Replaces the default check-list look inside #coa only.
+   ------------------------------------------------------------------------- */
+#coa .split-body {
+  min-width: 0;
+}
+
+#coa .split-body > .sub-h {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(201, 164, 92, 0.75);
+  margin: 0 0 1.5rem;
+}
+
+#coa .check-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.85rem;
+  counter-reset: coa-truth;
+}
+
+@media (max-width: 780px) {
+  #coa .check-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+#coa .check-list li {
+  position: relative;
+  counter-increment: coa-truth;
+  padding: 1.1rem 1.1rem 1.1rem 3.4rem;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.01));
+  border: 1px solid rgba(201, 164, 92, 0.16);
+  border-left: 2px solid rgba(201, 164, 92, 0.5);
+  border-radius: 10px;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: rgba(242, 236, 221, 0.78);
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* Zero-padded gold number */
+#coa .check-list li::before {
+  content: counter(coa-truth, decimal-leading-zero);
+  position: absolute;
+  left: 1.1rem;
+  top: 1.05rem;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: 500;
+  font-style: italic;
+  color: #c9a45c;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  opacity: 0.9;
+}
+
+#coa .check-list li:hover {
+  background:
+    linear-gradient(135deg, rgba(201, 164, 92, 0.08), rgba(255, 255, 255, 0.02));
+  border-color: rgba(201, 164, 92, 0.38);
+  border-left-color: #c9a45c;
+  transform: translateX(3px);
+  box-shadow: 0 8px 28px -18px rgba(0, 0, 0, 0.7);
+}
+
+#coa .check-list li strong {
+  display: block;
+  color: #f2ecdd;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.01em;
+  margin-bottom: 0.2rem;
+}
+
+/* -------------------------------------------------------------------------
+   DOWNLOADS PANEL — looks like a lab document
+   ------------------------------------------------------------------------- */
+#coa .info-panel {
+  position: relative;
+  background:
+    linear-gradient(160deg, rgba(201, 164, 92, 0.07), rgba(255, 255, 255, 0.02) 60%);
+  border: 1px solid rgba(201, 164, 92, 0.22);
+  border-radius: 14px;
+  padding: 2rem 1.75rem 1.75rem;
+  overflow: hidden;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+/* Corner brackets, like a certificate frame */
+#coa .info-panel::before,
+#coa .info-panel::after {
+  content: "";
+  position: absolute;
+  width: 26px;
+  height: 26px;
+  border: 1px solid rgba(201, 164, 92, 0.55);
+  pointer-events: none;
+}
+
+#coa .info-panel::before {
+  top: 12px;
+  left: 12px;
+  border-right: none;
+  border-bottom: none;
+}
+
+#coa .info-panel::after {
+  bottom: 12px;
+  right: 12px;
+  border-left: none;
+  border-top: none;
+}
+
+#coa .info-panel .art {
+  height: 110px;
+  margin: 0 0 1.5rem;
+  border-radius: 8px;
+  background-size: cover;
+  background-position: center;
+  opacity: 0.55;
+  filter: sepia(0.15) contrast(1.05);
+}
+
+#coa .info-panel .sub-h {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.45rem;
+  font-weight: 500;
+  color: #f2ecdd;
+  margin: 0 0 0.6rem;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+#coa .info-panel .fineprint {
+  color: rgba(242, 236, 221, 0.55);
+  font-size: 0.78rem;
+  line-height: 1.5;
+  margin: 0 0 1.1rem;
+}
+
+#coa .info-panel .cta-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin: 0 0 1.25rem;
+}
+
+/* Override buttons inside the panel to look like document links */
+#coa .info-panel .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0.85rem 1.1rem;
+  font-size: 0.88rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  border-radius: 8px;
+  text-align: left;
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+#coa .info-panel .btn-gold {
+  background: #c9a45c;
+  color: #1b2415;
+  border: 1px solid #c9a45c;
+  font-weight: 600;
+}
+
+#coa .info-panel .btn-gold:hover {
+  background: #d9b76a;
+  border-color: #d9b76a;
+  transform: translateY(-1px);
+}
+
+#coa .info-panel .btn-outline {
+  background: transparent;
+  color: rgba(242, 236, 221, 0.85);
+  border: 1px solid rgba(201, 164, 92, 0.35);
+}
+
+#coa .info-panel .btn-outline:hover {
+  background: rgba(201, 164, 92, 0.1);
+  border-color: #c9a45c;
+  color: #f2ecdd;
+  transform: translateY(-1px);
+}
+
+#coa .info-panel .fineprint a {
+  color: #c9a45c;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+#coa .info-panel .fineprint a:hover {
+  color: #d9b76a;
+}
+
+/* -------------------------------------------------------------------------
+   Adjust the shared .split just inside #coa so the two columns balance
+   (does not affect .split on other pages)
+   ------------------------------------------------------------------------- */
+@media (min-width: 901px) {
+  #coa .split {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    gap: 3rem;
+    align-items: start;
+  }
+}
+
+@media (max-width: 900px) {
+  #coa .split {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+
+/* =========================================================================
+   EXPORT ENQUIRY FORM — export.html #enquiry
+   ========================================================================= */
+.export-form {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(201, 164, 92, 0.22);
+  border-radius: 14px;
+  padding: 2rem 1.75rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.export-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 640px) {
+  .export-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.form-field-full {
+  grid-column: 1 / -1;
+}
+
+.form-field label {
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: rgba(242, 236, 221, 0.85);
+}
+
+.form-field label span {
+  color: #c9a45c;
+  margin-left: 2px;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  font: inherit;
+  font-size: 0.92rem;
+  padding: 0.7rem 0.85rem;
+  background: rgba(0, 0, 0, 0.18);
+  color: #f2ecdd;
+  border: 1px solid rgba(201, 164, 92, 0.22);
+  border-radius: 8px;
+  transition: border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-field textarea {
+  resize: vertical;
+  min-height: 90px;
+  font-family: inherit;
+  line-height: 1.55;
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+  color: rgba(242, 236, 221, 0.35);
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  outline: none;
+  border-color: #c9a45c;
+  background: rgba(0, 0, 0, 0.28);
+  box-shadow: 0 0 0 3px rgba(201, 164, 92, 0.12);
+}
+
+.form-field input[aria-invalid="true"],
+.form-field select[aria-invalid="true"],
+.form-field textarea[aria-invalid="true"] {
+  border-color: #c66a4b;
+  box-shadow: 0 0 0 3px rgba(198, 106, 75, 0.14);
+}
+
+.export-form-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.export-form .form-msg {
+  font-size: 0.86rem;
+  color: rgba(242, 236, 221, 0.7);
+  margin: 0;
+  flex: 1;
+  min-width: 200px;
+  text-align: right;
+}
+
+.export-form .form-msg.is-error {
+  color: #e0a88f;
+}
+
+@media (max-width: 640px) {
+  .export-form-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .export-form .form-msg {
+    text-align: left;
+  }
 }

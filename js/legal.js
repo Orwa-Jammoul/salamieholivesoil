@@ -1,34 +1,36 @@
 /* =========================================================================
-   SALAMIEH OLIVE OIL — legal.js
+   O'ZAIT — legal.js
    Scroll-spy for the sticky "On this page" table of contents.
    Progressive enhancement — pages work without it.
    ========================================================================= */
 (() => {
-  'use strict';
+  "use strict";
 
-  const toc = document.querySelector('.legal-toc');
+  const toc = document.querySelector(".legal-toc");
   if (!toc) return;
 
   const links = Array.from(toc.querySelectorAll('a[href^="#"]'));
   if (!links.length) return;
 
   const sections = links
-    .map((a) => document.getElementById(a.getAttribute('href').slice(1)))
+    .map((a) => document.getElementById(a.getAttribute("href").slice(1)))
     .filter(Boolean);
 
   if (!sections.length) return;
 
-  const header = document.getElementById('siteHeader');
-  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Header height is read on every update, so if the sticky header grows
+  // or shrinks (e.g. logo swap), the TOC offset stays correct.
+  const header = document.getElementById("siteHeader");
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   const setActive = (id) => {
     links.forEach((a) => {
-      const active = a.getAttribute('href') === '#' + id;
-      a.classList.toggle('is-active', active);
+      const active = a.getAttribute("href") === "#" + id;
+      a.classList.toggle("is-active", active);
       if (active) {
-        a.setAttribute('aria-current', 'location');
+        a.setAttribute("aria-current", "location");
       } else {
-        a.removeAttribute('aria-current');
+        a.removeAttribute("aria-current");
       }
     });
   };
@@ -63,14 +65,14 @@
     requestAnimationFrame(update);
   };
 
-  window.addEventListener('scroll', onScroll, { passive: true });
-  window.addEventListener('resize', onScroll);
-  window.addEventListener('hashchange', onScroll);
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll);
+  window.addEventListener("hashchange", onScroll);
 
   // Smooth scroll with header offset for in-page TOC links.
   links.forEach((a) => {
-    a.addEventListener('click', (e) => {
-      const id = a.getAttribute('href').slice(1);
+    a.addEventListener("click", (e) => {
+      const id = a.getAttribute("href").slice(1);
       const target = document.getElementById(id);
       if (!target) return;
 
@@ -83,14 +85,14 @@
 
       window.scrollTo({
         top,
-        behavior: reduceMotion ? 'auto' : 'smooth'
+        behavior: reduceMotion ? "auto" : "smooth"
       });
 
-      history.replaceState(null, '', '#' + id);
+      history.replaceState(null, "", "#" + id);
       setActive(id);
 
       // Move focus for screen readers without a visual jump.
-      target.setAttribute('tabindex', '-1');
+      target.setAttribute("tabindex", "-1");
       target.focus({ preventScroll: true });
     });
   });

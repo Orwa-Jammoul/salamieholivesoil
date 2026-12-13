@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Returns, Refunds &amp; Quality Claims — Salamieh Olive Oil</title>
+    <title>Returns, Refunds &amp; Quality Claims — O'ZAIT</title>
     <meta
       name="description"
       content="How to return an unopened bottle, report damage, or raise a B2B quality claim against a lot COA — with claim windows, evidence requirements and remedies."
@@ -24,50 +24,20 @@
       document.documentElement.classList.add("js");
     </script>
 
-    <link
-      rel="icon"
-      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231b2415'/><ellipse cx='50' cy='58' rx='15' ry='24' fill='%23c9a45c'/><path d='M50 20c8 10 10 22 0 34-10-12-8-24 0-34z' fill='%237d8f63'/></svg>"
-    />
+    <link rel="icon" type="image/x-icon" href="assets/logo/OZAIT-logo-icon.ico" />
   </head>
   <body>
     <div class="grain" aria-hidden="true"></div>
 
     <header class="site-header" id="siteHeader">
       <div class="container header-inner">
-        <a
-          class="brand"
-          href="index.html"
-          aria-label="Salamieh Olive Oil — home"
-        >
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 64 64" fill="none">
-              <path
-                d="M32 58c-10-12-13-25 0-40 13 15 10 28 0 40Z"
-                fill="url(#bmR)"
-              />
-              <path
-                d="M32 58c-10-12-13-25 0-40 13 15 10 28 0 40Z"
-                stroke="#c9a45c"
-                stroke-width="1.4"
-              />
-              <defs>
-                <linearGradient
-                  id="bmR"
-                  x1="32"
-                  y1="18"
-                  x2="32"
-                  y2="58"
-                  gradientUnits="userSpaceOnUse"
-                >
-                  <stop stop-color="#7d8f63" />
-                  <stop offset="1" stop-color="#243019" />
-                </linearGradient>
-              </defs>
-            </svg>
-          </span>
-          <span class="brand-text"
-            ><strong>SALAMIEH</strong><em>Olive Oil</em></span
-          >
+        <a class="brand" href="index.html" aria-label="O'ZAIT — home">
+          <img
+            src="assets/logo/O'ZAIT-logo-horizontal.png"
+            alt="O'ZAIT Olive Oil"
+            class="brand-logo"
+            style="height: 48px; width: auto; display: block"
+          />
         </a>
 
         <nav class="nav" id="primaryNav" aria-label="Primary">
@@ -113,8 +83,8 @@
             and a defined remedy.
           </p>
           <p class="legal-meta">
-            <span>Last updated <span class="bracket">[DATE]</span></span>
-            <span>Claim window <span class="bracket">[14]</span> days</span>
+            <span>Last updated <span class="bracket" data-oz="returnsLastUpdated">[DATE]</span></span>
+            <span>Claim window <span class="bracket" data-oz="claimWindowDays">[14]</span> days</span>
             <span>Reference: lot COA</span>
           </p>
         </div>
@@ -170,14 +140,14 @@
             <p>
               If you buy as a consumer and your local law gives you a right to
               withdraw from a distance sale, you may do so within
-              <span class="bracket">[14]</span> days of receiving the goods,
+              <span class="bracket" data-oz="consumerWithdrawalDays">[14]</span> days of receiving the goods,
               provided the bottle is
               <strong>unopened, undamaged, and in its original packaging</strong
               >.
             </p>
             <ul>
               <li>
-                Email <span class="bracket">[orders@domain]</span> before
+                Email <a href="mailto:orders@ozait.com" class="text-link" data-oz="ordersEmail">[orders@domain]</a> before
                 returning anything, so we can issue return instructions.
               </li>
               <li>
@@ -209,11 +179,11 @@
               <li>Keep the lot code and packing slip.</li>
               <li>
                 Email the photographs and your order number to
-                <span class="bracket">[orders@domain]</span> within
-                <span class="bracket">[48]</span> hours of delivery.
+                <a href="mailto:orders@ozait.com" class="text-link" data-oz="ordersEmail">[orders@domain]</a> within
+                <span class="bracket" data-oz="breakageClaimHours">[48]</span> hours of delivery.
               </li>
               <li>
-                We will confirm within <span class="bracket">[2]</span> Business
+                We will confirm within <span class="bracket" data-oz="damageConfirmDays">[2]</span> Business
                 Days and send a replacement or refund, at your choice.
               </li>
             </ol>
@@ -249,7 +219,7 @@
                       affected, and the parameters in dispute
                     </td>
                     <td>
-                      Within <span class="bracket">[14]</span> days of discharge
+                      Within <span class="bracket" data-oz="claimWindowDays">[14]</span> days of discharge
                     </td>
                   </tr>
                   <tr>
@@ -267,7 +237,7 @@
                       sample
                     </td>
                     <td>
-                      Within <span class="bracket">[10]</span> Business Days
+                      Within <span class="bracket" data-oz="claimAssessmentDays">[10]</span> Business Days
                     </td>
                   </tr>
                   <tr>
@@ -277,7 +247,7 @@
                       laboratory analyses both samples; result is final and
                       binding
                     </td>
-                    <td><span class="bracket">[15–20]</span> Business Days</td>
+                    <td><span class="bracket" data-oz="independentAnalysisDays">[15–20]</span> Business Days</td>
                   </tr>
                   <tr>
                     <th scope="row">5. Remedy</th>
@@ -286,7 +256,7 @@
                       option
                     </td>
                     <td>
-                      Within <span class="bracket">[10]</span> Business Days of
+                      Within <span class="bracket" data-oz="claimRemedyDays">[10]</span> Business Days of
                       resolution
                     </td>
                   </tr>
@@ -327,7 +297,7 @@
 
           <section id="how-to-claim">
             <h2><span class="legal-num">06</span> How to start a claim</h2>
-            <p>Email <span class="bracket">[claims@domain]</span> with:</p>
+            <p>Email <a href="mailto:claims@ozait.com" class="text-link" data-oz="claimsEmail">[claims@domain]</a> with:</p>
             <ul>
               <li>Order or invoice number.</li>
               <li>Lot code from the neck label, carton, or drum.</li>
@@ -341,7 +311,7 @@
             </ul>
             <p>
               We will acknowledge within
-              <span class="bracket">[2]</span> Business Days and give you a
+              <span class="bracket" data-oz="claimAcknowledgeDays">[2]</span> Business Days and give you a
               named contact for the claim.
             </p>
           </section>
@@ -355,7 +325,7 @@
               </li>
               <li>
                 Approved refunds are processed within
-                <span class="bracket">[10]</span> Business Days; bank processing
+                <span class="bracket" data-oz="refundProcessDays">[10]</span> Business Days; bank processing
                 times are outside our control.
               </li>
               <li>
@@ -399,20 +369,20 @@
             <dl>
               <div>
                 <dt>Consumer orders</dt>
-                <dd><span class="bracket">[orders@domain]</span></dd>
+                <dd><a href="mailto:orders@ozait.com" class="text-link" data-oz="ordersEmail">[orders@domain]</a></dd>
               </div>
               <div>
                 <dt>B2B claims</dt>
-                <dd><span class="bracket">[claims@domain]</span></dd>
+                <dd><a href="mailto:claims@ozait.com" class="text-link" data-oz="claimsEmail">[claims@domain]</a></dd>
               </div>
               <div>
                 <dt>Phone / WhatsApp</dt>
-                <dd><span class="bracket">[+XXX]</span></dd>
+                <dd><span class="bracket" data-oz="phone">[+XXX]</span></dd>
               </div>
               <div>
                 <dt>Hours</dt>
                 <dd>
-                  <span class="bracket">[Sun–Thu, 09:00–17:00 GMT+3]</span>
+                  <span class="bracket" data-oz="businessHours">[Sun–Thu, 09:00–17:00 GMT+3]</span>
                 </dd>
               </div>
             </dl>
@@ -458,23 +428,17 @@
     <footer class="site-footer">
       <div class="container footer-grid">
         <div class="footer-brand">
-          <a class="brand" href="index.html">
-            <span class="brand-mark" aria-hidden="true">
-              <svg viewBox="0 0 64 64" fill="none">
-                <path
-                  d="M32 58c-10-12-13-25 0-40 13 15 10 28 0 40Z"
-                  fill="#c9a45c"
-                />
-              </svg>
-            </span>
-            <span class="brand-text"
-              ><strong>SALAMIEH</strong><em>Olive Oil</em></span
-            >
+          <a class="brand" href="index.html" aria-label="O'ZAIT — home">
+            <img
+              src="assets/logo/O'ZAIT-logo-horizontal-light.png"
+              alt="O'ZAIT Olive Oil"
+              style="height: 40px; width: auto; display: block"
+            />
           </a>
           <p>
-            Salamieh Olive Oil exports single-origin, rain-fed, cold-extracted
-            Syrian extra virgin olive oil from heritage Sourani and Kaissy
-            groves, with batch-level laboratory verification.
+            O'ZAIT exports single-origin, rain-fed, cold-extracted Syrian extra
+            virgin olive oil from heritage Sourani and Kaissy groves, with
+            batch-level laboratory verification.
           </p>
           <p class="footer-origin">Product of Syria.</p>
         </div>
@@ -497,16 +461,16 @@
 
         <div class="footer-col">
           <h4>Contact</h4>
-          <p><span class="bracket">[Company legal name]</span></p>
+          <p><span class="bracket" data-oz="companyLegalName">[Company legal name]</span></p>
           <p>
-            <span class="bracket"
+            <span class="bracket" data-oz="companyAddress"
               >[Street, Salamieh, Hama Governorate, Syria]</span
             >
           </p>
-          <p><a href="mailto:export@domain.com">export@domain.com</a></p>
-          <p><span class="bracket">[+XXX]</span></p>
+          <p><a href="mailto:export@ozait.com" data-oz="email">export@ozait.com</a></p>
+          <p><span class="bracket" data-oz="phone">[+XXX]</span></p>
           <p class="fineprint">
-            Hours <span class="bracket">[Sun–Thu, 09:00–17:00 GMT+3]</span>
+            Hours <span class="bracket" data-oz="businessHours">[Sun–Thu, 09:00–17:00 GMT+3]</span>
           </p>
         </div>
       </div>
@@ -514,7 +478,8 @@
       <div class="container footer-bottom">
         <p>
           © <span id="year">2026</span>
-          <span class="bracket">[Legal name]</span>. All rights reserved.
+          <span class="bracket" data-oz="legalName">[Legal name]</span>. All
+          rights reserved.
         </p>
         <nav aria-label="Legal">
           <a href="privacy.html">Privacy</a>
@@ -526,6 +491,7 @@
       </div>
     </footer>
 
+    <script src="js/data.js"></script>
     <script src="js/main.js"></script>
     <script src="js/legal.js"></script>
   </body>

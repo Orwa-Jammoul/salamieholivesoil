@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Cookie Policy — Salamieh Olive Oil</title>
+    <title>Cookie Policy — O'ZAIT</title>
     <meta
       name="description"
-      content="The cookies and similar technologies used on the Salamieh Olive Oil website, why we use them, and how to manage or withdraw consent."
+      content="The cookies and similar technologies used on the O'ZAIT website, why we use them, and how to manage or withdraw consent."
     />
     <meta name="robots" content="index,follow" />
     <meta name="theme-color" content="#1b2415" />
@@ -24,50 +24,20 @@
       document.documentElement.classList.add("js");
     </script>
 
-    <link
-      rel="icon"
-      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231b2415'/><ellipse cx='50' cy='58' rx='15' ry='24' fill='%23c9a45c'/><path d='M50 20c8 10 10 22 0 34-10-12-8-24 0-34z' fill='%237d8f63'/></svg>"
-    />
+    <link rel="icon" type="image/x-icon" href="assets/logo/OZAIT-logo-icon.ico" />
   </head>
   <body>
     <div class="grain" aria-hidden="true"></div>
 
     <header class="site-header" id="siteHeader">
       <div class="container header-inner">
-        <a
-          class="brand"
-          href="index.html"
-          aria-label="Salamieh Olive Oil — home"
-        >
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 64 64" fill="none">
-              <path
-                d="M32 58c-10-12-13-25 0-40 13 15 10 28 0 40Z"
-                fill="url(#bmC)"
-              />
-              <path
-                d="M32 58c-10-12-13-25 0-40 13 15 10 28 0 40Z"
-                stroke="#c9a45c"
-                stroke-width="1.4"
-              />
-              <defs>
-                <linearGradient
-                  id="bmC"
-                  x1="32"
-                  y1="18"
-                  x2="32"
-                  y2="58"
-                  gradientUnits="userSpaceOnUse"
-                >
-                  <stop stop-color="#7d8f63" />
-                  <stop offset="1" stop-color="#243019" />
-                </linearGradient>
-              </defs>
-            </svg>
-          </span>
-          <span class="brand-text"
-            ><strong>SALAMIEH</strong><em>Olive Oil</em></span
-          >
+        <a class="brand" href="index.html" aria-label="O'ZAIT — home">
+          <img
+            src="assets/logo/O'ZAIT-logo-horizontal.png"
+            alt="O'ZAIT Olive Oil"
+            class="brand-logo"
+            style="height: 48px; width: auto; display: block"
+          />
         </a>
 
         <nav class="nav" id="primaryNav" aria-label="Primary">
@@ -113,10 +83,12 @@
             for your consent.
           </p>
           <p class="legal-meta">
-            <span>Last updated <span class="bracket">[DATE]</span></span>
+            <span>Last updated <span class="bracket" data-oz="cookiesLastUpdated">[DATE]</span></span>
             <span
               >Consent banner:
-              <span class="bracket">[PROVIDER / custom]</span></span
+              <span class="bracket" data-oz="consentBannerProvider"
+                >[PROVIDER / custom]</span
+              ></span
             >
             <span>Applies to: this website</span>
           </p>
@@ -216,16 +188,24 @@
                 <tbody>
                   <tr>
                     <th scope="row">
-                      <span class="bracket">[cookie_name]</span>
+                      <span class="bracket" data-oz="cookieConsentName"
+                        >[cookie_name]</span
+                      >
                     </th>
                     <td>Strictly necessary</td>
                     <td>Stores your cookie consent choices</td>
                     <td>First party</td>
-                    <td><span class="bracket">[6 months]</span></td>
+                    <td>
+                      <span class="bracket" data-oz="cookieConsentDuration"
+                        >[6 months]</span
+                      >
+                    </td>
                   </tr>
                   <tr>
                     <th scope="row">
-                      <span class="bracket">[session_id]</span>
+                      <span class="bracket" data-oz="cookieSessionName"
+                        >[session_id]</span
+                      >
                     </th>
                     <td>Strictly necessary</td>
                     <td>Maintains your session and cart</td>
@@ -234,7 +214,9 @@
                   </tr>
                   <tr>
                     <th scope="row">
-                      <span class="bracket">[csrf_token]</span>
+                      <span class="bracket" data-oz="cookieCsrfName"
+                        >[csrf_token]</span
+                      >
                     </th>
                     <td>Strictly necessary</td>
                     <td>Protects forms against cross-site request forgery</td>
@@ -242,42 +224,78 @@
                     <td>Session</td>
                   </tr>
                   <tr>
-                    <th scope="row"><span class="bracket">[_ga]</span></th>
+                    <th scope="row">
+                      <span class="bracket" data-oz="cookieGaName">[_ga]</span>
+                    </th>
                     <td>Analytics</td>
                     <td>Distinguishes users for usage statistics</td>
-                    <td><span class="bracket">[Google]</span></td>
-                    <td><span class="bracket">[13 months]</span></td>
-                  </tr>
-                  <tr>
-                    <th scope="row"><span class="bracket">[_gid]</span></th>
-                    <td>Analytics</td>
-                    <td>Distinguishes users for usage statistics</td>
-                    <td><span class="bracket">[Google]</span></td>
-                    <td><span class="bracket">[24 hours]</span></td>
+                    <td>
+                      <span class="bracket" data-oz="cookieGaProvider"
+                        >[Google]</span
+                      >
+                    </td>
+                    <td>
+                      <span class="bracket" data-oz="cookieGaDuration"
+                        >[13 months]</span
+                      >
+                    </td>
                   </tr>
                   <tr>
                     <th scope="row">
-                      <span class="bracket">[pref_lang]</span>
+                      <span class="bracket" data-oz="cookieGidName">[_gid]</span>
+                    </th>
+                    <td>Analytics</td>
+                    <td>Distinguishes users for usage statistics</td>
+                    <td>
+                      <span class="bracket" data-oz="cookieGidProvider"
+                        >[Google]</span
+                      >
+                    </td>
+                    <td>
+                      <span class="bracket" data-oz="cookieGidDuration"
+                        >[24 hours]</span
+                      >
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">
+                      <span class="bracket" data-oz="cookiePrefLangName"
+                        >[pref_lang]</span
+                      >
                     </th>
                     <td>Preferences</td>
                     <td>Remembers your language choice</td>
                     <td>First party</td>
-                    <td><span class="bracket">[12 months]</span></td>
+                    <td>
+                      <span class="bracket" data-oz="cookiePrefLangDuration"
+                        >[12 months]</span
+                      >
+                    </td>
                   </tr>
                   <tr>
                     <th scope="row">
-                      <span class="bracket">[marketing_id]</span>
+                      <span class="bracket" data-oz="cookieMarketingName"
+                        >[marketing_id]</span
+                      >
                     </th>
                     <td>Marketing</td>
                     <td>Measures campaign performance</td>
-                    <td><span class="bracket">[Provider]</span></td>
-                    <td><span class="bracket">[90 days]</span></td>
+                    <td>
+                      <span class="bracket" data-oz="cookieMarketingProvider"
+                        >[Provider]</span
+                      >
+                    </td>
+                    <td>
+                      <span class="bracket" data-oz="cookieMarketingDuration"
+                        >[90 days]</span
+                      >
+                    </td>
                   </tr>
                 </tbody>
               </table>
             </div>
             <p class="fineprint">
-              <span class="bracket"
+              <span class="bracket" data-oz="cookieInventoryNote"
                 >[Remove rows for cookies you do not set. Add rows for any you
                 do. Re-check after installing or removing a plugin.]</span
               >
@@ -301,8 +319,8 @@
               </li>
               <li>
                 Your choice is stored for
-                <span class="bracket">[6]</span> months, after which we ask
-                again.
+                <span class="bracket" data-oz="consentStorageMonths">[6]</span>
+                months, after which we ask again.
               </li>
               <li>
                 You can change your choice at any time via the
@@ -325,7 +343,7 @@
             </p>
             <p>
               Current third parties:
-              <span class="bracket"
+              <span class="bracket" data-oz="thirdPartyList"
                 >[Google Analytics · Meta Pixel · payment provider · embedded
                 media]</span
               >. Each has its own privacy policy, linked from the consent banner
@@ -333,7 +351,7 @@
               <a class="text-link" href="privacy.html">Privacy Policy</a>.
             </p>
             <p class="fineprint">
-              <span class="bracket"
+              <span class="bracket" data-oz="thirdPartyRemoveNote"
                 >[Remove providers you do not use. Do not list a processor you
                 have not actually engaged.]</span
               >
@@ -356,14 +374,48 @@
             </ol>
             <p>Browser help pages for cookie settings:</p>
             <ul>
-              <li><span class="bracket">[Chrome]</span></li>
-              <li><span class="bracket">[Safari]</span></li>
-              <li><span class="bracket">[Firefox]</span></li>
-              <li><span class="bracket">[Edge]</span></li>
+              <li>
+                <a
+                  class="text-link"
+                  href="https://support.google.com/chrome/answer/95647"
+                  rel="noopener"
+                  target="_blank"
+                  >Chrome</a
+                >
+              </li>
+              <li>
+                <a
+                  class="text-link"
+                  href="https://support.apple.com/guide/safari/sfri11471/mac"
+                  rel="noopener"
+                  target="_blank"
+                  >Safari</a
+                >
+              </li>
+              <li>
+                <a
+                  class="text-link"
+                  href="https://support.mozilla.org/en-US/kb/clear-cookies-and-site-data-firefox"
+                  rel="noopener"
+                  target="_blank"
+                  >Firefox</a
+                >
+              </li>
+              <li>
+                <a
+                  class="text-link"
+                  href="https://support.microsoft.com/en-us/microsoft-edge/delete-cookies-in-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09"
+                  rel="noopener"
+                  target="_blank"
+                  >Edge</a
+                >
+              </li>
             </ul>
             <p class="fineprint">
-              Replace the bracketed items with live links to each browser's
-              cookie instructions.
+              <span class="bracket" data-oz="browserLinksNote"
+                >[Confirm the current URLs before publishing — browser help
+                pages move. Re-verify each release.]</span
+              >
             </p>
           </section>
 
@@ -380,7 +432,7 @@
               selling or sharing personal data.
             </p>
             <p class="fineprint">
-              <span class="bracket"
+              <span class="bracket" data-oz="dntGpcNote"
                 >[Confirm this statement matches your actual implementation. If
                 you sell or share personal data under a US state privacy law,
                 GPC handling is typically mandatory.]</span
@@ -402,8 +454,12 @@
             <h2><span class="legal-num">09</span> Contact</h2>
             <p>
               Questions about cookies or consent:
-              <span class="bracket">[privacy@domain]</span>. For how we handle
-              personal data more broadly, see the
+              <a
+                href="mailto:privacy@ozait.com"
+                class="text-link"
+                data-oz="privacyEmail"
+                >[privacy@domain]</a
+              >. For how we handle personal data more broadly, see the
               <a class="text-link" href="privacy.html">Privacy Policy</a>.
             </p>
           </section>
@@ -442,23 +498,17 @@
     <footer class="site-footer">
       <div class="container footer-grid">
         <div class="footer-brand">
-          <a class="brand" href="index.html">
-            <span class="brand-mark" aria-hidden="true">
-              <svg viewBox="0 0 64 64" fill="none">
-                <path
-                  d="M32 58c-10-12-13-25 0-40 13 15 10 28 0 40Z"
-                  fill="#c9a45c"
-                />
-              </svg>
-            </span>
-            <span class="brand-text"
-              ><strong>SALAMIEH</strong><em>Olive Oil</em></span
-            >
+          <a class="brand" href="index.html" aria-label="O'ZAIT — home">
+            <img
+              src="assets/logo/O'ZAIT-logo-horizontal-light.png"
+              alt="O'ZAIT Olive Oil"
+              style="height: 40px; width: auto; display: block"
+            />
           </a>
           <p>
-            Salamieh Olive Oil exports single-origin, rain-fed, cold-extracted
-            Syrian extra virgin olive oil from heritage Sourani and Kaissy
-            groves, with batch-level laboratory verification.
+            O'ZAIT exports single-origin, rain-fed, cold-extracted Syrian extra
+            virgin olive oil from heritage Sourani and Kaissy groves, with
+            batch-level laboratory verification.
           </p>
           <p class="footer-origin">Product of Syria.</p>
         </div>
@@ -481,16 +531,16 @@
 
         <div class="footer-col">
           <h4>Contact</h4>
-          <p><span class="bracket">[Company legal name]</span></p>
+          <p><span class="bracket" data-oz="companyLegalName">[Company legal name]</span></p>
           <p>
-            <span class="bracket"
+            <span class="bracket" data-oz="companyAddress"
               >[Street, Salamieh, Hama Governorate, Syria]</span
             >
           </p>
-          <p><a href="mailto:export@domain.com">export@domain.com</a></p>
-          <p><span class="bracket">[+XXX]</span></p>
+          <p><a href="mailto:export@ozait.com" data-oz="email">export@ozait.com</a></p>
+          <p><span class="bracket" data-oz="phone">[+XXX]</span></p>
           <p class="fineprint">
-            Hours <span class="bracket">[Sun–Thu, 09:00–17:00 GMT+3]</span>
+            Hours <span class="bracket" data-oz="businessHours">[Sun–Thu, 09:00–17:00 GMT+3]</span>
           </p>
         </div>
       </div>
@@ -498,7 +548,8 @@
       <div class="container footer-bottom">
         <p>
           © <span id="year">2026</span>
-          <span class="bracket">[Legal name]</span>. All rights reserved.
+          <span class="bracket" data-oz="legalName">[Legal name]</span>. All
+          rights reserved.
         </p>
         <nav aria-label="Legal">
           <a href="privacy.html">Privacy</a>
@@ -510,6 +561,7 @@
       </div>
     </footer>
 
+    <script src="js/data.js"></script>
     <script src="js/main.js"></script>
     <script src="js/legal.js"></script>
   </body>
